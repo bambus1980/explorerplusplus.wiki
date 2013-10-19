@@ -8,3 +8,9 @@ First, you'll need to download and setup the [Boost](http://www.boost.org/) libr
 Once you've downloaded and extracted Boost, you'll need to define an environment variable that points to the Boost installation directory:
 
 `BOOST := C:\Program Files (x86)\boost\boost_1_54_0`
+
+## Compiling
+Clone the Explorer++ repository, or download a copy of the code into a directory of your choice, and then open `Explorer++\Explorer++.sln`. From within Visual Studio, select `Debug` > `Start Without Debugging` to compile and run the program.
+
+### Visual Studio 2012 and 2013
+Currently, there are some minor incompatibilities that prevent Explorer++ from been compiled with either VS2012 or VS2013. If you would prefer to use a newer version of the IDE, and you have VS2010 installed, you can use [multi-targeting](http://blogs.msdn.com/b/vcblog/archive/2009/12/08/c-native-multi-targeting.aspx) to build Explorer++.
