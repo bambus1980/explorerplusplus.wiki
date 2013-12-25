@@ -1,0 +1,3 @@
+![Project relationships](images/project-relationships.png)
+
+Within the `Explorer++` solution, there are several projects. The `Explorer++` project is the main project. It contains the startup code, manages the top-level resources and depends on each of the other projects. The `Helper` project is at the bottom of the hierarchy. It contains miscellaneous helper functionality, and each of the other projects depends on it.
