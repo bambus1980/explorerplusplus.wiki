@@ -8,6 +8,8 @@ Within the `Explorer++` solution, there are several projects:
 
 * **DisplayWindow**
 
+    Responsible for drawing the gradient background and file previews shown within the display pane.
+
 * **HolderWindow**
 
 * **MyTreeView**
