@@ -1,1 +1,0 @@
-LEft BAR
